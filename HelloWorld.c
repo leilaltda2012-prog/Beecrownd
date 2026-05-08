@@ -9,6 +9,8 @@ int somar(int a, int b) {
     return a + b;
 }
 
+int pinto(){}
+
 int subtrair(int a, int b) {
     return a - b;
 }
