@@ -5,7 +5,12 @@ int print_top(char* nome) {
     return 0;
 }
 
+int somar(int a, int b) {
+    return a + b;
+}
+
 int main() {
     print_top("Alice");
-    return 0; 
+    printf("A soma de 5 e 3 é: %d\n", somar(5, 3));
+    return 0;
 }
